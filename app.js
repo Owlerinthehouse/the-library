@@ -1,4 +1,3 @@
-
 /* =========================================
    THE LIBRARY — BOOK DATABASE
    Add your books inside this array.
@@ -37,6 +36,18 @@ const books = [
     description: "An annotated English translation of Émile Burnouf's 1872 study of comparative religion, with a translator's introduction and historical context.",
     coverTitle: "The Science\nof Religions",
     readUrl: "books/the-science-of-religions.pdf",
+    luluUrl: "",
+    featured: true
+  },
+
+  {
+    id: "de-neptuno",
+    title: "De Neptuno",
+    author: "Émile Burnouf",
+    type: "Annotated English Translation",
+    description: "An annotated English translation of Émile Burnouf's 1850 Paris thesis on the god Neptune and his cult in ancient Greece, especially the Peloponnese, with the original footnotes retained and a translator's introduction.",
+    coverTitle: "De\nNeptuno",
+    readUrl: "books/de-neptuno.pdf",
     luluUrl: "",
     featured: true
   }
